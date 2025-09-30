@@ -11,6 +11,8 @@ const Recipe = () => {
       alert("Enter the meal name!");
       return;
     }
+ 
+
 
     setLoading(true);
 
